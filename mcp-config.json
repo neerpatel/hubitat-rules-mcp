@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "hubitat-rules": {
+      "command": "node",
+      "args": ["dist/index.js"],
+      "cwd": "/path/to/hubitat-rules-mcp"
+    }
+  }
+}
